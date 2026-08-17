@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Teleprompter Overlay</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="drag-bar" class="drag-bar">
+    <span class="dot"></span>
+    <span id="status-text" class="status-text">protected · Ctrl+Shift+H hide · Ctrl+Shift+X click-through</span>
+  </div>
+
+  <div id="script-viewport" class="script-viewport">
+    <div id="script-content" class="script-content" contenteditable="true" spellcheck="false"
+      >Paste or type your script here.
+
+Click into this text to edit it directly. Use the controls below to adjust font size, opacity, and auto-scroll speed.</div>
+  </div>
+
+  <div id="controls" class="controls">
+    <button id="play-pause" title="Play/Pause (Ctrl+Shift+Space)">▶</button>
+
+    <label class="ctrl-label">
+      Speed
+      <input id="speed" type="range" min="0" max="10" step="1" value="2" />
+    </label>
+
+    <label class="ctrl-label">
+      Font
+      <input id="font-size" type="range" min="14" max="48" step="1" value="22" />
+    </label>
+
+    <label class="ctrl-label">
+      Opacity
+      <input id="opacity" type="range" min="20" max="100" step="5" value="85" />
+    </label>
+
+    <button id="reset-scroll" title="Back to top">⤒</button>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

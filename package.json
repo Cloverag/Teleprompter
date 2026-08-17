@@ -1,0 +1,14 @@
+{
+  "name": "teleprompter-overlay",
+  "version": "1.0.0",
+  "description": "A capture-excluded teleprompter overlay for Windows",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}
